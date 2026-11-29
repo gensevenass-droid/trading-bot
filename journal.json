@@ -359,5 +359,24 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BNB:short:pantulan:1795924800000",
+  "name": "BNB",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1795924800000,
+  "entry": 551.26,
+  "sl": 556.8564285714285,
+  "tp1": 542.8653571428572,
+  "tp2": 534.4707142857144,
+  "score": 5,
+  "exchange": "okx",
+  "created": "2026-11-29T08:29:59.677060+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
