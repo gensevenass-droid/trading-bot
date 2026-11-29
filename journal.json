@@ -335,9 +335,9 @@
   "score": 4,
   "exchange": "okx",
   "created": "2026-11-29T04:37:16.084014+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp1_sl",
+  "r": 0.25,
+  "resolved": 1795953600000,
   "tp1_hit": true,
   "tp1_notified": true
  },
@@ -354,9 +354,9 @@
   "score": 4,
   "exchange": "okx",
   "created": "2026-11-29T04:37:18.871833+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp1_sl",
+  "r": 0.25,
+  "resolved": 1795953600000,
   "tp1_hit": true,
   "tp1_notified": true
  },
@@ -378,5 +378,24 @@
   "resolved": null,
   "tp1_hit": true,
   "tp1_notified": true
+ },
+ {
+  "id": "SOL:long:pantulan:1795953600000",
+  "name": "SOL",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1795953600000,
+  "entry": 72.08,
+  "sl": 69.54321428571428,
+  "tp1": 75.88517857142857,
+  "tp2": 79.69035714285714,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-11-29T16:45:16.228090+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
