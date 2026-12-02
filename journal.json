@@ -530,5 +530,43 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "SOL:long:pantulan:1796184000000",
+  "name": "SOL",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1796184000000,
+  "entry": 72.81,
+  "sl": 71.48714285714286,
+  "tp1": 74.79428571428572,
+  "tp2": 76.77857142857144,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-02T09:33:32.027376+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
+ },
+ {
+  "id": "BNB:long:pantulan:1796184000000",
+  "name": "BNB",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1796184000000,
+  "entry": 569.65,
+  "sl": 560.795,
+  "tp1": 582.9325,
+  "tp2": 596.215,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-02T09:33:34.827804+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
