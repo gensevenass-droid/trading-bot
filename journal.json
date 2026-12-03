@@ -525,9 +525,9 @@
   "score": 4,
   "exchange": "okx",
   "created": "2026-12-02T01:54:09.292437+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796284800000,
   "tp1_hit": true,
   "tp1_notified": true
  },
@@ -642,8 +642,8 @@
   "status": "open",
   "r": null,
   "resolved": null,
-  "tp1_hit": false,
-  "tp1_notified": false
+  "tp1_hit": true,
+  "tp1_notified": true
  },
  {
   "id": "BNB:short:pantulan:1796241600000",
@@ -658,9 +658,9 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-03T02:11:53.723051+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796284800000,
   "tp1_hit": true,
   "tp1_notified": true
  },
