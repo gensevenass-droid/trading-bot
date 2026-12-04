@@ -682,5 +682,24 @@
   "resolved": null,
   "tp1_hit": true,
   "tp1_notified": true
+ },
+ {
+  "id": "SOL:short:pantulan:1796371200000",
+  "name": "SOL",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1796371200000,
+  "entry": 66.63,
+  "sl": 69.8175,
+  "tp1": 61.848749999999995,
+  "tp2": 57.067499999999995,
+  "score": 5,
+  "exchange": "okx",
+  "created": "2026-12-04T12:42:17.831127+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
