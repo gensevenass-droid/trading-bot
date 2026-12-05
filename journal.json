@@ -639,9 +639,9 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-03T02:11:50.694743+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796414400000,
   "tp1_hit": true,
   "tp1_notified": true
  },
@@ -677,9 +677,9 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-03T10:13:43.188981+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796414400000,
   "tp1_hit": true,
   "tp1_notified": true
  },
@@ -696,10 +696,10 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-04T12:42:17.831127+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
-  "tp1_hit": false,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796414400000,
+  "tp1_hit": true,
   "tp1_notified": false
  },
  {
@@ -718,8 +718,8 @@
   "status": "open",
   "r": null,
   "resolved": null,
-  "tp1_hit": false,
-  "tp1_notified": false
+  "tp1_hit": true,
+  "tp1_notified": true
  },
  {
   "id": "ETH:short:pantulan:1796385600000",
@@ -734,10 +734,10 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-04T16:59:20.790955+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
-  "tp1_hit": false,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796414400000,
+  "tp1_hit": true,
   "tp1_notified": false
  },
  {
@@ -753,10 +753,10 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-04T16:59:24.453329+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
-  "tp1_hit": false,
+  "status": "tp2",
+  "r": 2.25,
+  "resolved": 1796414400000,
+  "tp1_hit": true,
   "tp1_notified": false
  }
 ]
