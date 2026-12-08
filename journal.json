@@ -796,5 +796,43 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BTC:short:pantulan:1796673600000",
+  "name": "BTC",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1796673600000,
+  "entry": 47425.9,
+  "sl": 48884.53928571429,
+  "tp1": 45237.94107142858,
+  "tp2": 43049.982142857145,
+  "score": 5,
+  "exchange": "okx",
+  "created": "2026-12-08T00:22:47.183738+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
+ },
+ {
+  "id": "BNB:short:pantulan:1796673600000",
+  "name": "BNB",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1796673600000,
+  "entry": 450.21,
+  "sl": 460.49071428571426,
+  "tp1": 434.7889285714285,
+  "tp2": 419.36785714285713,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-08T00:22:51.460636+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
