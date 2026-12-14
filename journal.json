@@ -1081,5 +1081,24 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BNB:short:retest:1797235200000",
+  "name": "BNB",
+  "direction": "short",
+  "kind": "retest",
+  "ts": 1797235200000,
+  "entry": 446.32,
+  "sl": 480.8846428571429,
+  "tp1": 394.47303571428563,
+  "tp2": 342.6260714285712,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-14T13:52:36.960630+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]

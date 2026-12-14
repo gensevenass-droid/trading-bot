@@ -10,7 +10,8 @@
     "BNB:long:pantulan": 1796227200000,
     "BTC:long:pantulan": 1796097600000,
     "ETH:long:pantulan": 1796889600000,
-    "BTC:short:retest": 1796385600000
+    "BTC:short:retest": 1796385600000,
+    "BNB:short:retest": 1797235200000
   },
   "heartbeat": "2026-12-14",
   "settings": {},
