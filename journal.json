@@ -1157,5 +1157,24 @@
   "resolved": null,
   "tp1_hit": true,
   "tp1_notified": true
+ },
+ {
+  "id": "ETH:short:pantulan:1797336000000",
+  "name": "ETH",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1797336000000,
+  "entry": 1385.3,
+  "sl": 1428.2064285714287,
+  "tp1": 1320.940357142857,
+  "tp2": 1256.5807142857138,
+  "score": 6,
+  "exchange": "okx",
+  "created": "2026-12-15T16:07:02.702925+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
