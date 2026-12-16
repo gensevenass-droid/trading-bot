@@ -4,7 +4,7 @@
     "BNB:short": 1795219200000,
     "SOL:short:pantulan": 1797264000000,
     "BNB:short:pantulan": 1797148800000,
-    "BTC:short:pantulan": 1797264000000,
+    "BTC:short:pantulan": 1797364800000,
     "ETH:short:pantulan": 1797336000000,
     "SOL:long:pantulan": 1796227200000,
     "BNB:long:pantulan": 1796227200000,
@@ -13,7 +13,7 @@
     "BTC:short:retest": 1796385600000,
     "BNB:short:retest": 1797235200000
   },
-  "heartbeat": "2026-12-15",
+  "heartbeat": "2026-12-16",
   "settings": {},
   "update_offset": 81531719,
   "start_date": "2026-11-21",
