@@ -1290,5 +1290,24 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "ETH:long:pantulan:1797782400000",
+  "name": "ETH",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1797782400000,
+  "entry": 1555.24,
+  "sl": 1512.8639285714285,
+  "tp1": 1618.8041071428574,
+  "tp2": 1682.3682142857147,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-20T21:22:20.947987+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
