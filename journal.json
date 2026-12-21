@@ -1309,5 +1309,24 @@
   "resolved": 1797811200000,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BTC:short:pantulan:1797868800000",
+  "name": "BTC",
+  "direction": "short",
+  "kind": "pantulan",
+  "ts": 1797868800000,
+  "entry": 44813.5,
+  "sl": 45874.735714285714,
+  "tp1": 43221.64642857143,
+  "tp2": 41629.79285714286,
+  "score": 5,
+  "exchange": "okx",
+  "created": "2026-12-21T23:46:39.495664+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
