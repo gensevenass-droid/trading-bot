@@ -1323,9 +1323,9 @@
   "score": 5,
   "exchange": "okx",
   "created": "2026-12-21T23:46:39.495664+00:00",
-  "status": "open",
-  "r": null,
-  "resolved": null,
+  "status": "sl",
+  "r": -1.0,
+  "resolved": 1797897600000,
   "tp1_hit": false,
   "tp1_notified": false
  }
