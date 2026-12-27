@@ -1404,5 +1404,43 @@
   "resolved": null,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BTC:long:pantulan:1798315200000",
+  "name": "BTC",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1798315200000,
+  "entry": 49347.2,
+  "sl": 48501.89285714286,
+  "tp1": 50615.160714285696,
+  "tp2": 51883.1214285714,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-27T02:49:12.673198+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
+ },
+ {
+  "id": "ETH:long:pantulan:1798315200000",
+  "name": "ETH",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1798315200000,
+  "entry": 1579.34,
+  "sl": 1552.5396428571428,
+  "tp1": 1619.5405357142856,
+  "tp2": 1659.7410714285713,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2026-12-27T02:49:16.114277+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
