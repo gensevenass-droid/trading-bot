@@ -1594,5 +1594,24 @@
   "resolved": 1798718400000,
   "tp1_hit": false,
   "tp1_notified": false
+ },
+ {
+  "id": "BTC:long:pantulan:1798776000000",
+  "name": "BTC",
+  "direction": "long",
+  "kind": "pantulan",
+  "ts": 1798776000000,
+  "entry": 49421.6,
+  "sl": 48653.40357142857,
+  "tp1": 50573.894642857136,
+  "tp2": 51726.18928571428,
+  "score": 4,
+  "exchange": "okx",
+  "created": "2027-01-01T09:33:30.087202+00:00",
+  "status": "open",
+  "r": null,
+  "resolved": null,
+  "tp1_hit": false,
+  "tp1_notified": false
  }
 ]
